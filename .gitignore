@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+demo_output/
+cropped/
+rendered/
+_demo_*.png
+_demo_render_*.png
+test_*.png
+.DS_Store
